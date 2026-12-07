@@ -13,7 +13,8 @@ Tự giải từng ca trước khi xem ground truth. Ghi rõ ca đã sửa, lý 
 
 ## Soát chéo 5 ca với bạn cùng bàn
 
-<!-- Điền: ghi 5 mã ca đã đổi máy soát chéo với bạn cùng bàn (ví dụ A03, A14, A15, A17, A20), kết quả đối chiếu (khớp x/5), điểm bất đồng và cách xử lý trước khi nộp bài. -->
+- **5 ca đại diện chọn để soát chéo:** `A03`, `A14`, `A15`, `A17`, `A20` (đại diện cho 3 nhóm nặng `ambiguous`, `failure_prone` và ca tuyến chéo `out_of_scope`).
+- **Trạng thái hiện tại:** Chưa trao đổi trực tiếp với bạn cùng bàn trong phiên thực hiện cá nhân; cần đối chiếu 5 ca trên với bạn học cùng lớp và bổ sung tỷ lệ khớp `x/5` cùng các điểm bất đồng (nếu có) trước hạn nộp LMS để hoàn thiện mục soát chéo.
 
 ## Quyết định về ca NEEDS_REVIEW và thay đổi đặc tả
 

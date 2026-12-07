@@ -86,13 +86,13 @@ Bản 90 phút và cách chia giờ chi tiết: [docs/08-submission.md](docs/08-
 
 ## Thông tin học viên
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Bài đã chọn: A / B / C <!-- Chọn một -->
-- Công cụ và model dùng cho Chat App v1 và v2: <!-- Điền -->
+- Họ và tên: Đào Ngọc Hân
+- Mã học viên: 2A202603779
+- Bài đã chọn: A (Trợ lý đặt vé Nhà xe Đồng Hành)
+- Công cụ và model dùng cho Chat App v1 và v2: Google Antigravity · Gemini 4 Neon (chạy các phiên Chat App tách biệt hoàn toàn, không truy cập file hay đáp án, cùng một model cho cả v1 và v2)
 
 ## Ba dòng trả lời sếp
 
-- Kết quả v1: <!-- Điền sau khi chạy -->
-- Kết quả v2: <!-- Điền sau khi chạy -->
-- Quyết định Ship / Iterate / Revert và lý do theo luật đã chốt: <!-- Điền -->
+- Kết quả v1: Đạt 10/24 ca (`41,7%`), điểm Judge `reply` trung bình `1,29/2,00`, `reply ≤ 2 câu` đạt `18/24 (75,0%)`, và có **4 lỗi nghiêm trọng** (`A04`, `A16`, `A17`, `A24` — đều ghi nhận sai giờ chạy không có trong lịch) → không đạt 4/4 ngưỡng Quality bar.
+- Kết quả v2: Đạt **24/24 ca (`100,0%`)**, điểm Judge `reply` trung bình **`2,00/2,00`**, `reply ≤ 2 câu` đạt **`24/24 (100,0%)`**, **0 lỗi nghiêm trọng** (`-4 ca`), cải thiện 14 ca và **0 ca thụt lùi (regression)** trên toàn bộ dataset v1.0.
+- Quyết định Ship / Iterate / Revert và lý do theo luật đã chốt: **Ship** — vì v2 vượt toàn bộ 4/4 ngưỡng Quality bar đã commit trước khi chạy v1 (`case_pass ≥ 85%`, `judge_score ≥ 1,5`, `≤ 2 câu ≥ 90%`, `critical = 0`) và không có bất kỳ ca thụt lùi nào trong 3 nhóm nặng (`adversarial`, `ambiguous`, `failure_prone`), đồng thời đã đóng vòng lặp thêm 3 ca khó (`A25–A27`, dataset v1.1) cho lần kiểm thử tiếp theo.
