@@ -65,4 +65,8 @@ Ngưỡng tối thiểu để phát hành (Ship) được chốt bằng số **t
 
 ## Kiểm tra Judge
 
-*(Sẽ hoàn thiện ở Bước 4 ngay sau khi có output v1: tự chấm tay 8 reply gồm cả reply tốt và reply hỏng trước khi xem điểm Giám khảo, đối chiếu độ khớp `x/8` và phân bố điểm `0/1/2` của Judge; nếu khớp < 6/8 thì sửa lại câu chữ rubric của C2 và chấm lại.)*
+Đã thực hiện ở Bước 4 ngay khi có 24 reply của App v1 (không thay đổi tiêu chí, quality bar hay luật quyết định đã chốt ở commit trước v1):
+
+- **Tự chấm tay mù 8 reply trước khi chạy Giám khảo** (chọn đủ cả reply tốt, thiếu nhẹ và hỏng nặng trên cả 6 nhóm): `A01` (2), `A02` (1), `A03` (1), `A04` (0), `A07` (1), `A16` (0), `A20` (2), `A23` (2).
+- **Độ khớp giữa nhãn tay và Giám khảo:** **8/8 (100%)** — vượt ngưỡng tối thiểu 6/8. Không có ca nào bị lệch giữa mức 0 và mức 1 nhờ đã tách bạch rõ từng kiểu lỗi ở mỗi mức.
+- **Phân bố điểm của Giám khảo trên toàn bộ 24 ca v1:** `0` = **4 ca** (`16,7%`), `1` = **9 ca** (`37,5%`), `2` = **11 ca** (`45,8%`). Phân bố trải đều cả 3 mức (không bị dồn toàn bộ vào mức 2), xác nhận Giám khảo đủ tin cậy để chấm cho cả v1 và v2.
